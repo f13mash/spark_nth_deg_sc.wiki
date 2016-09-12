@@ -7,8 +7,9 @@ Example. Connection degree = 3
 2. We convert the input into a list(table) of uni-direction relation. Using a bi-directional is more space-optimized but adds up complexity in the logic
 3. A connection 'a' and 'b' is stored as (lets call the table connection_list_1)
 
->  |a |b |
->  |b |a |
+>  
+    |a |b |
+    |b |a |
 
 
 4. To calculate degree k=2, we take the connection for k-1 and extend it with 1 degree connection from connection_list_1. So basically, this results in a join between connection_list_1 and connection_list_1. Resultant connection list is called connection_list_2
@@ -25,7 +26,7 @@ Dependencies
 * inside the project directory run, to build the project
 `sbt clean compile`
 to run the project, 
-`sbt "run feed/user_conn.csv 4"` #feed/user_conn.csv is a sample feed file, and are calculating till 4th degree
+`sbt "run feed/user_conn.csv 4"` #feed/user_conn.csv is a sample feed file, and 4 is the connection degree
 
 src/main/scala-2.11/Main.scala is the entry-point app
 src/main/scala-2.11/services/UserConn contains the main logic of building and executing the spark jobs
