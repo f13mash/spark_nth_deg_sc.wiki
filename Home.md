@@ -6,12 +6,10 @@ Example. Connection degree = 3
 1. As input we already have data for connection degree  = 1
 2. We convert the input into a list(table) of uni-direction relation. Using a bi-directional is more space-optimized but adds up complexity in the logic
 3. A connection 'a' and 'b' is stored as (lets call the table connection_list_1)
-  ______
-  |u1|u2|
-  -------
-  |a |b |
-  |b |a |
-  -------
+
+>  |a |b |
+>  |b |a |
+
 
 4. To calculate degree k=2, we take the connection for k-1 and extend it with 1 degree connection from connection_list_1. So basically, this results in a join between connection_list_1 and connection_list_1. Resultant connection list is called connection_list_2
 5. For k = 3, we use connection_list_2 and connection_list_1, and perform join operation again.
