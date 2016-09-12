@@ -22,7 +22,7 @@ In the current approach, as connection_list_1 is used at all stages, so it is ca
 
 Dependencies
 * Scala 2.11
-* SBT
+* SBT (http://www.scala-sbt.org/0.13/docs/Setup.html)
 * inside the project directory run, to build the project
 `sbt clean compile`
 to run the project, 
