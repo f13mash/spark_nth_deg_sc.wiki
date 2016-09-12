@@ -3,10 +3,13 @@
 Dependencies
 * Scala 2.11
 * SBT (http://www.scala-sbt.org/0.13/docs/Setup.html)
-* inside the project directory run, to build the project
+* inside the project directory run, to build the project execute
+
 `sbt clean compile`
-* to run the project, 
-`sbt "run feed/user_conn.csv 4"` #feed/user_conn.csv is a sample feed file, and 4 is the connection degree
+* to run the project execute,
+ 
+`sbt "run feed/user_conn.csv 4"` 
+feed/user_conn.csv is a sample feed file, and 4 is the connection degree
 
 src/main/scala-2.11/Main.scala is the entry-point app
 src/main/scala-2.11/services/UserConn contains the main logic of building and executing the spark jobs
